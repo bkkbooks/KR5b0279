@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0279/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0279/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玄珠心鏡註
+  date: '2015-08-29 00:15:38.471100'
+  source:
+    repository: kanripo
+    path: KR5b0279
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0279_000-ZTDZ.yaml, hash: 'sha256:283a2bce7f5c5d87b3a5b2bfec53a8341bc62baa0319507831bb6720bcb93506'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0279_000-ZTDZ.markers.yaml, hash: 'sha256:5d3b5a0689e867a75dded550224a7ff45bce1f1a9fcfce00e29c56e5d6985343'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0279_SJB_000-100680b
+    span:
+    - body
+    - 0
+    - 2537
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:e67e0e628d89832d86da987d9972e79199c02c648add052e60eed417ebff0c1c
